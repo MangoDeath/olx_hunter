@@ -1,0 +1,7 @@
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml==5.2.2
+python-telegram-bot[asyncio]==21.3
+python-dotenv==1.0.1
+matplotlib==3.9.0
+pytest==8.2.2

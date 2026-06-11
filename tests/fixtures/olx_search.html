@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"><title>OLX — поиск</title></head>
+<body>
+<div id="root">
+
+  <!-- Card 1: normal listing with all fields -->
+  <div data-cy="l-card" data-id="123456789">
+    <a href="/d/obyavlenie/iphone-15-pro-128gb-ID123456789.html">
+      <img src="https://ireland.apollo.olxcdn.com/v1/files/abc123/image;s=644x461" alt="iPhone 15 Pro" />
+      <h6>iPhone 15 Pro 128gb</h6>
+      <p data-testid="ad-price">450 000 тг</p>
+      <p data-testid="location-date">Алматы - 10 мая 2024 г.</p>
+    </a>
+  </div>
+
+  <!-- Card 2: listing with price containing spaces and "тг" -->
+  <div data-cy="l-card" data-id="987654321">
+    <a href="/d/obyavlenie/samsung-galaxy-s24-ultra-ID987654321.html">
+      <img src="https://ireland.apollo.olxcdn.com/v1/files/def456/image;s=644x461" alt="Samsung" />
+      <h6>Samsung Galaxy S24 Ultra 256GB</h6>
+      <p data-testid="ad-price">1 200 000 тг</p>
+      <p data-testid="location-date">Астана - 9 мая 2024 г.</p>
+    </a>
+  </div>
+
+  <!-- Card 3: listing without price ("Договорная") -->
+  <div data-cy="l-card" data-id="111222333">
+    <a href="/d/obyavlenie/macbook-pro-m3-ID111222333.html">
+      <img src="https://ireland.apollo.olxcdn.com/v1/files/ghi789/image;s=644x461" alt="Macbook" />
+      <h6>MacBook Pro M3 14"</h6>
+      <p data-testid="ad-price">Договорная</p>
+      <p data-testid="location-date">Алматы - 8 мая 2024 г.</p>
+    </a>
+  </div>
+
+  <!-- Card 4: listing without photo -->
+  <div data-cy="l-card" data-id="444555666">
+    <a href="/d/obyavlenie/airpods-pro-2-ID444555666.html">
+      <h6>AirPods Pro 2</h6>
+      <p data-testid="ad-price">85 000 тг</p>
+      <p data-testid="location-date">Шымкент - 7 мая 2024 г.</p>
+    </a>
+  </div>
+
+  <!-- Card 5: broken card — no link, should be skipped -->
+  <div data-cy="l-card" data-id="000000000">
+    <h6>Broken listing</h6>
+    <p data-testid="ad-price">999 тг</p>
+  </div>
+
+</div>
+</body>
+</html>
