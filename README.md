@@ -2,6 +2,15 @@
 
 A personal tool for tracking good deals on olx.kz with Telegram notifications.
 
+## Screenshots
+
+| Deal notification | Price history chart |
+|---|---|
+| ![Deal notification](docs/screenshot-notification.png) | ![Price history](docs/screenshot-history.png) |
+
+> Add your own screenshots to a `docs/` folder with the filenames above
+> (`screenshot-notification.png`, `screenshot-history.png`) and they will render here.
+
 ## Installation
 
 ```cmd
